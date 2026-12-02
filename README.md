@@ -1,6 +1,6 @@
 # Hi, I'm Brandon! 👋
 
-I'm a **Full Stack Software Engineer** at **Fidelity Investments**, where I work on backend services, API development, and cloud-based financial technology.
+I'm a **Software Engineer** at **Fidelity Investments** based out of the Westlake, TX office, where I work on backend services, API development, and cloud-based financial technology.
 
 I graduated from **Washington University in St. Louis** 🐻 in 2023 with a BSBA in Finance and Computer Science.
 
