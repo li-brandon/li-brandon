@@ -11,5 +11,5 @@ I graduated from **Washington University in St. Louis** 🐻 in 2023 with a BSBA
 ## 📫 Connect
 
 - **Email:** [li.brandon@outlook.com](mailto:li.brandon@outlook.com)
-- **LinkedIn:** [Profile](https://www.linkedin.com/in/bli0706/)
-- **X / Twitter:** [Profile](https://x.com/bli0706)
+- **LinkedIn:** [Brandon Li](https://www.linkedin.com/in/bli0706/)
+- **X / Twitter:** [bli0706](https://x.com/bli0706)
