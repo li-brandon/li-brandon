@@ -6,6 +6,8 @@ Before I transferred to Fidelity Labs, I was in Asset Management Technology work
 
 I graduated from **Washington University in St. Louis** 🐻 in 2023 with a BSBA in Finance and Computer Science.
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=li-brandon&theme=0)](https://git-wrapped.com/profiles/li-brandon)
+
 ## 📫 Connect
 
 - **Email:** [li.brandon@outlook.com](mailto:li.brandon@outlook.com)
