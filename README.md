@@ -8,6 +8,8 @@ I graduated from **Washington University in St. Louis** 🐻 in 2023 with a BSBA
 
 [![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=li-brandon&theme=0)](https://git-wrapped.com/profiles/li-brandon)
 
+[![Tokscale Stats](https://tokscale.ai/api/embed/li-brandon/svg?tokens=compact&cost=compact)](https://tokscale.ai/u/li-brandon)
+
 ## 📫 Connect
 
 - **Email:** [li.brandon@outlook.com](mailto:li.brandon@outlook.com)
